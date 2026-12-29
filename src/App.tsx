@@ -13,6 +13,7 @@ import {
   Copy,
   FileText,
 } from 'lucide-react';
+import pharmacyCounterImg from './assets/images/pharmacy_counter_roanoke_1798545623372.jpg';
 
 type FeeTier = 'standard' | 'vip';
 type ContactTopic =
@@ -37,8 +38,7 @@ interface FaqItem {
   answer: string;
 }
 
-const PHARMACY_IMAGE_URL =
-  '/src/assets/images/pharmacy_counter_roanoke_1798545623372.jpg';
+const PHARMACY_IMAGE_URL = pharmacyCounterImg;
 
 const RESOURCES: ResourceItem[] = [
   {
