@@ -1,0 +1,6 @@
+{
+  "name": "Fair Way Pharmacy",
+  "description": "Roanoke's Own Cost-Plus Pharmacy — Insurance-free, hassle-free, 100% transparent prescription pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
